@@ -55,7 +55,7 @@ export const ContactSection = () => {
                     </div>
                     <span>ameerashfak90@gmail.com</span>
                   </a>
-                  <a href="https://wa.me/8848470244?text=Hi, I saw your portfolio and would like to get in touch." target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-muted-foreground hover:text-foreground transition-colors group">
+                  <a href="https://wa.me/+918848470244?text=Hi, I saw your portfolio and would like to get in touch." target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-muted-foreground hover:text-foreground transition-colors group">
                     <div className="p-3 bg-secondary rounded-lg group-hover:bg-green-500/20 group-hover:text-green-500 transition-colors">
                       <MessageCircle className="w-5 h-5" />
                     </div>

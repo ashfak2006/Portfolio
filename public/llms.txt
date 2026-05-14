@@ -1,0 +1,19 @@
+# Ashfak Ameer - AI-Focused Full-Stack Developer
+
+## About
+Hi, I'm Ashfak Ameer, a full-stack developer and freelancer based in Malappuram. Currently in my third year of pursuing a Bachelor of Computer Applications (BCA) at Calicut University. I specialize in bridging the gap between academic learning and practical engineering, focusing on the synergy between robust backend architectures and dynamic frontends.
+
+## Expertise & Skills
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Backend:** Django, High-concurrency systems
+- **Artificial Intelligence:** AI Integration, RAG (Retrieval-Augmented Generation) systems, Intelligent web systems
+- **Approach:** Startup mindset, building fast, iterating, and delivering real-world value through efficient code.
+
+## Background
+- **Role:** Full-Stack Developer & Freelancer
+- **Location:** Malappuram, India
+- **University:** Calicut University (BCA, 3rd Year)
+- **Portfolio URL:** https://yourportfolio.com
+
+## Focus Areas
+I actively integrate Artificial Intelligence to create smarter, more intuitive applications. My journey began with a deep curiosity about web technologies, driving me to evolve from building simple static sites to full-stack engineering. Whether it's implementing RAG systems or building highly concurrent backends, my goal remains constant: build fast, iterate, and deliver real-world value.

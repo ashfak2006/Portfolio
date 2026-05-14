@@ -41,7 +41,7 @@ export const AboutSection = () => {
             The <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">Story</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            A self-taught developer navigating the intersection of web development and artificial intelligence.
+            A student, freelancer, and full-stack developer navigating the intersection of web engineering and artificial intelligence.
           </p>
         </motion.div>
 
@@ -54,13 +54,13 @@ export const AboutSection = () => {
           >
             <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
               <p>
-                My journey began with a curiosity about how things work on the internet. As a student, I spent countless hours diving into tutorials, reading documentation, and writing code late into the night. What started as building simple static sites quickly evolved into full-stack engineering.
+                Hi, I'm <strong className="text-foreground">Ashfak Ameer</strong>, a full-stack developer and freelancer based in Malappuram. Currently in my third year of pursuing a Bachelor of Computer Applications (BCA) at Calicut University, my journey began with a deep curiosity about web technologies, driving me to evolve from building simple static sites to full-stack engineering.
               </p>
               <p>
-                Today, I focus on the synergy between robust backend architectures (like Django) and dynamic frontends (React/Next.js), while actively integrating <strong className="text-foreground">Artificial Intelligence</strong> to create smarter, more intuitive applications.
+                As a student, I bridge the gap between academic learning and practical engineering. I focus on the synergy between robust backend architectures (like Django) and dynamic frontends (React/Next.js), while actively integrating <strong className="text-foreground">Artificial Intelligence</strong> to create smarter, more intuitive applications.
               </p>
               <p>
-                Whether it's implementing RAG systems or building a highly concurrent backend, I approach every challenge with a startup mindset: build fast, iterate, and solve real problems.
+                Balancing my academic studies with freelance projects, I approach every technical challenge with a startup mindset. Whether it's implementing RAG systems or building highly concurrent backends, my goal remains constant: build fast, iterate, and deliver real-world value through efficient code.
               </p>
             </div>
           </motion.div>
